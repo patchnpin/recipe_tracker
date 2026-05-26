@@ -1,0 +1,78 @@
+{
+  "slug": "my-recipe-name",
+  "title": "My Recipe Name",
+  "description": "A short, appetizing description of this dish — 1 or 2 sentences.",
+  "emoji": "🍽",
+  "tags": ["tag-one", "tag-two", "tag-three"],
+
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 4,
+  "difficulty": "Easy",
+  "source": "Where did this recipe come from?",
+
+  "ingredients": [
+    { "amount": 2, "unit": "cups", "name": "ingredient name" },
+    { "amount": 1, "unit": "tbsp", "name": "another ingredient" },
+    { "amount": 3, "name": "eggs" },
+    { "name": "salt and pepper to taste" }
+  ],
+
+  // ── OR, if your recipe has multiple ingredient sections (e.g. cake + topping,
+  //        main dish + sauce), use this format instead ──
+  //
+  // "ingredients": [
+  //   {
+  //     "section": "For the sauce",
+  //     "items": [
+  //       { "amount": 2, "unit": "cups", "name": "crushed tomatoes" },
+  //       { "amount": 1, "unit": "tbsp", "name": "olive oil" }
+  //     ]
+  //   },
+  //   {
+  //     "section": "For the main dish",
+  //     "items": [
+  //       { "amount": 1, "unit": "lb", "name": "pasta" },
+  //       { "name": "salt for pasta water" }
+  //     ]
+  //   }
+  // ],
+
+  "steps": [
+    {
+      "title": "Step title (optional)",
+      "text": "Write out this step in full sentences. Be as detailed as you like."
+    },
+    {
+      "title": "Another step",
+      "text": "Continue with the next instruction."
+    }
+  ],
+
+  "notes": "Any tips, substitutions, or storage instructions go here. This is optional — delete this line if you don't have notes."
+}
+
+
+// ── QUICK REFERENCE ──────────────────────────────────────────
+//
+// SLUG: Lowercase, hyphens instead of spaces. Must match filename.
+//       Example: "creamy-tomato-soup" → save as creamy-tomato-soup.json
+//
+// TAGS (use any combo, or make your own):
+//   Protein:    chicken  beef  pork  seafood  vegetarian  vegan
+//   Effort:     quick-and-easy  weeknight  weekend-project  make-ahead
+//   Course:     appetizer  main  side-dish  soup  dessert  salad
+//   Occasion:   holiday  thanksgiving  christmas  bbq  potluck  crowd-pleaser
+//   Diet:       gluten-free  dairy-free  low-carb
+//   Other:      baking  comfort-food  spicy
+//
+// UNITS (common): cup  tbsp  tsp  oz  lb  g  kg  ml
+//                 pinch  can  package  clove  sprig
+//
+// EMOJI: Pick one that fits the dish 🍝🥗🍲🥩🍗🥘🍜🫕🍰🍩
+//
+// IMAGE (optional): Add "image": "images/my-photo.jpg" and put a photo
+//                   in the /images/ folder.
+//
+// DIFFICULTY: "Easy"  "Medium"  "Challenging"

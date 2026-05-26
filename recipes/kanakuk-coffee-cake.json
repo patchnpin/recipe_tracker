@@ -1,0 +1,66 @@
+{
+    "slug": "kanakuk-coffee-cake",
+    "title": "Kanakuk Coffee Cake",
+    "description": "Kanakuk's world famous Sunday morning coffee cake. Complete with a crumbly topping and a hint of cinnamon.",
+    "emoji": "🍰",
+    "tags": [
+        "dessert",
+        "baking",
+        "weekend-project"
+    ],
+    "prepTime": 20,
+    "cookTime": 45,
+    "totalTime": 65,
+    "servings": 12,
+    "difficulty": "Easy",
+    "source": "https://shelikestoeat.com/2015/04/13/kanakuks-famous-coffee-cake/",
+    "ingredients": [
+        {
+            "section": "Topping",
+            "items": [
+                {"amount": 1, "unit": "cups", "name": "brown sugar"},
+                {"amount": 0.33, "unit": "cups", "name": "all purpose flour (add an extra tbsp)"},
+                {"amount": 4, "unit": "tsp", "name": "cinnamon"},
+                {"amount": 6, "unit": "tbsp", "name": "cold butter chopped into small pieces"}
+            ]
+        },
+        {
+            "section": "Cake",
+            "items": [
+                {"amount": 2.25, "unit": "cups", "name": "all purpose flour"},
+                {"amount": 1.75, "unit": "cups", "name": "granulatedsugar"},
+                {"amount": 4, "unit": "tsp", "name": "baking powder"},
+                {"amount": 1, "unit": "tsp", "name": "coarse sea salt"},
+                {"amount": 3, "unit": "", "name": "eggs"},
+                {"amount": 1, "unit": "tbsp", "name": "vanilla"},
+                {"amount": 1.5, "unit": "sticks", "name": "butter"},
+                {"amount": 0.75, "unit": "cups", "name": "water"},
+                {"amount": 0.5, "unit": "cups", "name": "evaporated milk"}
+            ]
+        }
+    ],
+    "steps": [
+        {
+            "title": "",
+            "text": "Preheat the oven to 350°F. Grease and flour a 9x13 inch pan (use ghee or butter for best results)."
+        },
+        {
+            "title": "",
+            "text": "In a medium bowl, combine topping ingredients. Work cold butter in with your fingers until the mixture resembles coarse crumbs and all of the butter chunks have been worked in. Put in a ziploc bag, seal it, and place in the fridge."
+        },
+        {
+            "title": "",
+            "text": "In a large bowl, combine flour, sugar, baking powder, and salt. Whist to incorporrate. In a separate, larger bowl, beat the eggs for a minute or two, until foamy & fluffy. Add vanilla and evaporated milk."
+        },
+        {
+            "title": "",
+            "text": "Melt the butter in a small bowl. Add water to the melted butter, gently stir to make sure all of the butter has completely melted. Add the melted butter/water to they egg mixture. Whisk to combine. Add half of the dry ingredients into the egg mixture and whisk. Add the second half of the dry ingredients and mix until combined and no longer lumpy. Pour the batter into the prepared baking dish. Bake for 20 minutes."
+        },
+        {
+            "title": "",
+            "text": "Remove the cake from the oven. Sprinkle chilled topping evenly over the top of the batter. Make sure to cover well, including the edges. Bake for 20-25 minutes more, until the center is no longer jiggly and a toothpick inserted into the center comes out clean. Let cool for 8-10 minutes. Enjoy!"
+        }
+    ],
+    "notes": "Might want to try adding cinnamon to the cake batter next time?",
+    "image": "/images/kanakuk-coffee-cake.jpg"
+}

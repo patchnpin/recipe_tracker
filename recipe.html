@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #faf7f2;
+      --ink: #1c1410;
+      --ink-light: #5c4f44;
+      --ink-muted: #9c8e83;
+      --accent: #c0392b;
+      --border: #e8e0d5;
+      --tag-bg: #f0ebe4;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+    }
+
+    /* ── Top nav ── */
+    .topnav {
+      background: var(--ink);
+      padding: 14px 40px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .back-link {
+      color: rgba(250,247,242,0.6);
+      text-decoration: none;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.15s;
+    }
+    .back-link:hover { color: #faf7f2; }
+    .back-link::before { content: '←'; }
+    .nav-site {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      color: #d4a574;
+      font-size: 15px;
+      text-decoration: none;
+    }
+
+    /* ── Hero ── */
+    .hero {
+      width: 100%;
+      height: clamp(240px, 40vw, 420px);
+      object-fit: cover;
+      display: block;
+      background: linear-gradient(135deg, #f0ebe4 0%, #e8ddd2 100%);
+    }
+    .hero-placeholder {
+      width: 100%;
+      height: clamp(180px, 25vw, 280px);
+      background: linear-gradient(135deg, #f5f0ea 0%, #ede5da 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 80px;
+    }
+
+    /* ── Content wrapper ── */
+    .content {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 40px 100px;
+    }
+
+    /* ── Title block ── */
+    .recipe-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+    .recipe-tag {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      background: var(--tag-bg);
+      padding: 4px 10px;
+      border-radius: 3px;
+    }
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(30px, 5vw, 48px);
+      font-weight: 400;
+      line-height: 1.15;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+    .description {
+      font-size: 16px;
+      color: var(--ink-light);
+      line-height: 1.65;
+      font-weight: 300;
+      margin-bottom: 24px;
+    }
+
+    /* ── Meta strip ── */
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding: 20px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 44px;
+    }
+    .meta-item { display: flex; flex-direction: column; gap: 2px; }
+    .meta-label {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+    .meta-value {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    /* ── Two-column layout ── */
+    .recipe-layout {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    /* ── Ingredients ── */
+    .section-label {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+
+    /* ── Servings adjuster ── */
+    .servings-adjuster {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      padding: 12px 14px;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+    .servings-label { font-size: 13px; color: var(--ink-light); flex: 1; }
+    .adj-btn {
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      border: 1.5px solid var(--border);
+      background: var(--cream);
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      color: var(--ink);
+      transition: all 0.15s;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .adj-btn:hover { border-color: var(--ink); background: white; }
+    #servings-display {
+      font-size: 18px;
+      font-weight: 500;
+      min-width: 20px;
+      text-align: center;
+    }
+
+    .ingredients-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+    .ingredients-list li {
+      padding: 9px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+      line-height: 1.5;
+      display: flex;
+      gap: 10px;
+    }
+    .ingredients-list li:last-child { border-bottom: none; }
+    .ing-amount {
+      font-weight: 500;
+      color: var(--ink);
+      min-width: 64px;
+      flex-shrink: 0;
+    }
+    .ing-name { color: var(--ink-light); }
+
+    /* ── Ingredient sections ── */
+    .ing-section { margin-bottom: 8px; }
+    .ing-section:last-child { margin-bottom: 0; }
+    .ing-section-heading {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      padding: 14px 0 4px;
+      border-bottom: 2px solid var(--border);
+      margin-bottom: 0;
+    }
+    .ing-section:first-child .ing-section-heading { padding-top: 0; }
+
+    /* ── Notes ── */
+    .notes-box {
+      margin-top: 28px;
+      padding: 16px;
+      background: #fff9f3;
+      border: 1px solid #f0e4d4;
+      border-radius: 6px;
+      font-size: 13px;
+      color: var(--ink-light);
+      line-height: 1.6;
+    }
+    .notes-box strong { display: block; color: var(--ink); margin-bottom: 4px; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; }
+
+    /* ── Steps ── */
+    .steps-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .step {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+    .step-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 400;
+      color: var(--border);
+      line-height: 1;
+      min-width: 36px;
+      user-select: none;
+    }
+    .step-body { flex: 1; }
+    .step-title {
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+    .step-text {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--ink-light);
+    }
+    .step.done .step-text { color: var(--ink-muted); text-decoration: line-through; }
+    .step.done .step-num { color: var(--accent); opacity: 0.4; }
+    .step { cursor: pointer; }
+
+    @media (max-width: 640px) {
+      .topnav { padding: 12px 20px; }
+      .content { padding: 28px 20px 60px; }
+      .recipe-layout { grid-template-columns: 1fr; gap: 40px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="topnav">
+  <a href="index.html" class="back-link">Back to recipes</a>
+  <a href="index.html" class="nav-site">The Recipe Collection</a>
+</nav>
+
+<div id="hero-area"></div>
+
+<div class="content" id="content">
+  <p style="color:var(--ink-muted);padding-top:40px;">Loading recipe…</p>
+</div>
+
+<script>
+  // ── Parse slug from URL ──
+  const params = new URLSearchParams(location.search);
+  const slug = params.get('r');
+
+  async function loadRecipe() {
+    if (!slug) { showError('No recipe specified.'); return; }
+    try {
+      // First try loading by slug as filename
+      let res = await fetch(`recipes/${slug}.json`);
+      if (!res.ok) {
+        // Fall back: load index and search by title
+        const idx = await fetch('recipes/index.json').then(r=>r.json());
+        const match = idx.find(f => f.replace('.json','') === slug);
+        if (!match) throw new Error('not found');
+        res = await fetch(`recipes/${match}`);
+      }
+      const recipe = await res.json();
+      render(recipe);
+    } catch(e) {
+      showError('Recipe not found.');
+    }
+  }
+
+  function showError(msg) {
+    document.getElementById('content').innerHTML = `<p style="color:var(--ink-muted);padding-top:40px;">${msg} <a href="index.html" style="color:var(--accent)">← Go back</a></p>`;
+  }
+
+  let baseServings = 4;
+  let currentServings = 4;
+  let ingredientsData = [];
+
+  function render(r) {
+    document.title = `${r.title} · My Recipes`;
+    baseServings = r.servings || 4;
+    currentServings = baseServings;
+    ingredientsData = r.ingredients || [];
+
+    // Hero image
+    const heroArea = document.getElementById('hero-area');
+    if (r.image) {
+      heroArea.innerHTML = `<img class="hero" src="${r.image}" alt="${r.title}">`;
+    } else {
+      heroArea.innerHTML = `<div class="hero-placeholder">${r.emoji || '🍴'}</div>`;
+    }
+
+    const tags = (r.tags||[]).map(t=>`<span class="recipe-tag">${t.replace(/-/g,' ')}</span>`).join('');
+    const prepTime = r.prepTime ? `<div class="meta-item"><div class="meta-label">Prep</div><div class="meta-value">${r.prepTime} min</div></div>` : '';
+    const cookTime = r.cookTime ? `<div class="meta-item"><div class="meta-label">Cook</div><div class="meta-value">${r.cookTime} min</div></div>` : '';
+    const totalTime = (r.totalTime||r.time) ? `<div class="meta-item"><div class="meta-label">Total</div><div class="meta-value">${r.totalTime||r.time} min</div></div>` : '';
+    const difficulty = r.difficulty ? `<div class="meta-item"><div class="meta-label">Difficulty</div><div class="meta-value">${r.difficulty}</div></div>` : '';
+    const sourceDisplay = r.source
+      ? (r.source.startsWith('http')
+          ? `<a href="${r.source}" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor;">${new URL(r.source).hostname.replace(/^www\./, '')}</a>`
+          : r.source)
+      : null;
+    const source = sourceDisplay ? `<div class="meta-item"><div class="meta-label">Source</div><div class="meta-value" style="font-size:13px">${sourceDisplay}</div></div>` : '';
+
+    const steps = (r.steps||[]).map((s,i) => {
+      const title = typeof s === 'object' && s.title ? `<div class="step-title">${s.title}</div>` : '';
+      const text = typeof s === 'object' ? s.text : s;
+      return `<li class="step" onclick="toggleStep(this)">
+        <div class="step-num">${String(i+1).padStart(2,'0')}</div>
+        <div class="step-body">${title}<div class="step-text">${text}</div></div>
+      </li>`;
+    }).join('');
+
+    const notes = r.notes ? `<div class="notes-box"><strong>Notes</strong>${r.notes}</div>` : '';
+
+    document.getElementById('content').innerHTML = `
+      ${tags ? `<div class="recipe-tags">${tags}</div>` : ''}
+      <h1>${r.title}</h1>
+      ${r.description ? `<p class="description">${r.description}</p>` : ''}
+      <div class="meta-strip">
+        ${prepTime}${cookTime}${totalTime}
+        <div class="meta-item"><div class="meta-label">Serves</div><div class="meta-value">${r.servings||'—'}</div></div>
+        ${difficulty}${source}
+      </div>
+      <div class="recipe-layout">
+        <div class="ingredients-col">
+          <div class="section-label">Ingredients</div>
+          <div class="servings-adjuster">
+            <span class="servings-label">Adjust servings</span>
+            <button class="adj-btn" onclick="adjustServings(-1)">−</button>
+            <span id="servings-display">${baseServings}</span>
+            <button class="adj-btn" onclick="adjustServings(1)">+</button>
+          </div>
+          <div id="ing-list">${renderIngredients()}</div>
+          ${notes}
+        </div>
+        <div class="steps-col">
+          <div class="section-label">Instructions</div>
+          <ol class="steps-list">${steps}</ol>
+        </div>
+      </div>`;
+  }
+
+  function renderIngredients() {
+    const ratio = currentServings / baseServings;
+
+    // Detect sectioned format: array of objects with a "section" key
+    const isSectioned = Array.isArray(ingredientsData) &&
+      ingredientsData.length > 0 &&
+      typeof ingredientsData[0] === 'object' &&
+      'section' in ingredientsData[0];
+
+    if (isSectioned) {
+      return ingredientsData.map(group => {
+        const items = (group.items || []).map(ing => renderIngItem(ing, ratio)).join('');
+        return `<div class="ing-section">
+          <div class="ing-section-heading">${group.section}</div>
+          <ul class="ingredients-list">${items}</ul>
+        </div>`;
+      }).join('');
+    }
+
+    // Flat list (original format)
+    return `<ul class="ingredients-list">${ingredientsData.map(ing => renderIngItem(ing, ratio)).join('')}</ul>`;
+  }
+
+  function renderIngItem(ing, ratio) {
+    let amount = '', name = '';
+    if (typeof ing === 'string') {
+      name = ing;
+    } else {
+      amount = ing.amount ? formatAmount(ing.amount * ratio) : '';
+      const unit = ing.unit ? ' ' + ing.unit : '';
+      name = ing.name || '';
+      amount = amount + unit;
+    }
+    return `<li><span class="ing-amount">${amount}</span><span class="ing-name">${name}</span></li>`;
+  }
+
+  function formatAmount(n) {
+    if (!n) return '';
+    const fracs = [[1,4],[1,3],[1,2],[2,3],[3,4]];
+    const whole = Math.floor(n);
+    const dec = n - whole;
+    let fracStr = '';
+    for (const [num,den] of fracs) {
+      if (Math.abs(dec - num/den) < 0.08) { fracStr = `${num}⁄${den}`; break; }
+    }
+    if (!fracStr && dec > 0.08) fracStr = dec.toFixed(1).replace(/^0/,'');
+    const wholeStr = whole > 0 ? String(whole) : '';
+    return (wholeStr + (wholeStr && fracStr ? ' ' : '') + fracStr) || n.toFixed(1);
+  }
+
+  function adjustServings(delta) {
+    const next = currentServings + delta;
+    if (next < 1) return;
+    currentServings = next;
+    document.getElementById('servings-display').textContent = currentServings;
+    const list = document.getElementById('ing-list');
+    if (list) list.innerHTML = renderIngredients();
+  }
+
+  function toggleStep(el) {
+    el.classList.toggle('done');
+  }
+
+  loadRecipe();
+</script>
+</body>
+</html>

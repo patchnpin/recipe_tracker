@@ -1,0 +1,49 @@
+{
+  "slug": "neimen-marcus-chocolate-chip-cookies",
+  "title": "Neimen Marcus Chocolate Chip Cookies",
+  "description": "Delicious chocolate chip cookies served at the annual Neimen Marcus holiday party.",
+  "emoji": "🍪",
+  "tags": ["dessert", "baking", "cookies"],
+
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 60,
+  "servings": 24,
+  "difficulty": "Easy",
+  "source": "",
+
+  "ingredients": [
+    { "amount": 1.25, "unit": "sticks", "name": "butter (softened)" },
+    { "amount": 1.25, "unit": "cups", "name": "brown sugar" },
+    { "amount": 1, "name": "egg" },
+    { "amount": 1, "unit": "tbsp", "name": "vanilla" },
+    { "amount": 1, "unit": "tsp", "name": "baking soda" },
+    { "amount": 0.5, "unit": "tsp", "name": "salt" },
+    { "amount": 2.5, "unit": "cups", "name": "flour" },
+    { "amount": 12, "unit": "oz", "name": "semi-sweet mini chocolate chips" }
+  ],
+  "steps": [
+    {
+      "title": "",
+      "text": "Cream butter and sugar until fluffy. Beat in egg and vanilla."
+    },
+    {
+      "title": "",
+      "text": "Combine soda, salt, and flour. Add to butter mixture and mix until blended. Stir in the chocolate chips."
+    },
+    {
+      "title": "",
+      "text": "Roll dough into 1 inch balls and place on lined cookie sheet. Flatten softly with a glass."
+    },
+    {
+      "title": "",
+      "text": "Chill for at least 30 minutes."
+    },
+    {
+      "title": "",
+      "text": "Bake at 350°F for 10-12 minutes, until edges are golden. Let cool on the cookie sheet for 5 minutes before transferring to a wire rack to cool completely."
+    }
+  ],
+
+  "notes": "Add raisins or pecans for a fun twist."
+}

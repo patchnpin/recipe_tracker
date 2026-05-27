@@ -1,0 +1,81 @@
+{
+  "slug": "snickerdoodles",
+  "title": "Snickerdoodles",
+  "description": "Classic soft snickerdoodle cookies coated in cinnamon sugar with a light, chewy center.",
+  "emoji": "🍪",
+  "tags": ["dessert", "cookies", "baking", "classic"],
+
+  "prepTime": 20,
+  "cookTime": 11,
+  "totalTime": 31,
+  "servings": 24,
+  "difficulty": "Easy",
+  "source": "Dessert",
+
+  "ingredients": [
+    {
+      "section": "Cookie Dough",
+      "items": [
+        { "amount": 1, "unit": "cup", "name": "unsalted butter, softened" },
+        { "amount": 1.5, "unit": "cups", "name": "sugar" },
+        { "amount": 2, "unit": "whole", "name": "eggs" },
+        { "amount": 2, "unit": "tsp", "name": "vanilla extract" },
+        { "amount": 2.75, "unit": "cups", "name": "all-purpose flour" },
+        { "amount": "1–1.5", "unit": "tsp", "name": "cream of tartar" },
+        { "amount": 0.5, "unit": "tsp", "name": "baking soda" },
+        { "amount": 0.75, "unit": "tsp", "name": "salt" }
+      ]
+    },
+    {
+      "section": "Cinnamon-Sugar Coating",
+      "items": [
+        { "amount": 0.25, "unit": "cup", "name": "sugar" },
+        { "amount": 1.5, "unit": "tbsp", "name": "cinnamon" }
+      ]
+    }
+  ],
+
+  "steps": [
+    {
+      "title": "Cream butter and sugar",
+      "text": "Cream the softened butter and sugar together for 4–5 minutes until light and fluffy. Scrape down the sides of the bowl."
+    },
+    {
+      "title": "Add wet ingredients",
+      "text": "Mix in the eggs and vanilla extract, then cream for another 1–2 minutes until fully incorporated."
+    },
+    {
+      "title": "Add dry ingredients",
+      "text": "Stir in the flour, cream of tartar, baking soda, and salt just until combined. Do not overmix."
+    },
+    {
+      "title": "Chill the dough (optional)",
+      "text": "Refrigerate the dough for 20–30 minutes if time allows to help improve texture and handling."
+    },
+    {
+      "title": "Prepare cinnamon sugar",
+      "text": "Mix sugar and cinnamon together in a small bowl until evenly combined."
+    },
+    {
+      "title": "Shape and coat cookies",
+      "text": "Roll dough into small balls until smooth. Coat each ball thoroughly in the cinnamon-sugar mixture, rolling twice for full coverage."
+    },
+    {
+      "title": "Bake",
+      "text": "Place cookies on a parchment-lined baking sheet and bake at 350°F for 9–11 minutes."
+    },
+    {
+      "title": "Cool",
+      "text": "Let cookies cool on the baking sheet for several minutes before transferring to a rack."
+    }
+  ],
+
+  "notes": [
+    "Cream of tartar gives snickerdoodles their classic tangy flavor and chewy texture.",
+    "Chilling the dough helps prevent spreading and improves texture.",
+    "Do not overbake — cookies should look slightly underdone in the center when removed.",
+    "For softer cookies, store in an airtight container once fully cooled.",
+    "Rolling twice in cinnamon sugar creates a thicker, more flavorful coating."
+  ],
+    "image": "/images/snickerdoodles.jpg"
+}

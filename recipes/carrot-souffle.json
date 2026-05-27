@@ -1,0 +1,51 @@
+{
+  "slug": "carrot-souffle-marks-world-famous",
+  "title": "Mark’s World Famous Carrot Soufflé",
+  "description": "Sweet, fluffy baked carrot soufflé made with sugar, butter, and vanilla. A classic Thanksgiving-style side dish.",
+  "emoji": "🥕",
+  "tags": ["thanksgiving", "side dish", "vegetarian", "holiday"],
+
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": 60,
+  "servings": 6,
+  "difficulty": "Easy",
+  "source": "Thanksgiving",
+
+  "ingredients": [
+    {
+      "section": "Main",
+      "items": [
+        { "amount": 1, "unit": "lb", "name": "carrots" },
+        { "amount": 1, "unit": "cup", "name": "sugar" },
+        { "amount": 0.5, "unit": "cup", "name": "butter, melted" },
+        { "amount": 3, "unit": "tbsp", "name": "flour" },
+        { "amount": 1, "unit": "tsp", "name": "baking powder" },
+        { "amount": 3, "unit": "whole", "name": "eggs" },
+        { "amount": 1, "unit": "tsp", "name": "vanilla extract" }
+      ]
+    }
+  ],
+
+  "steps": [
+    {
+      "title": "Prepare the carrots",
+      "text": "Chop the carrots and cook them until they are very tender. Drain any excess water before blending."
+    },
+    {
+      "title": "Blend the mixture",
+      "text": "Add the cooked carrots, sugar, melted butter, flour, baking powder, eggs, and vanilla to a blender. Blend until completely smooth."
+    },
+    {
+      "title": "Prepare the baking dish",
+      "text": "Grease a baking dish thoroughly to prevent sticking, then pour the blended mixture into the dish."
+    },
+    {
+      "title": "Bake the soufflé",
+      "text": "Bake at 350°F for about 45 minutes, or until set and lightly golden on top."
+    }
+  ],
+
+  "notes": [ "Do not open the oven while the soufflé is baking, as this can cause it to collapse." ],
+  "image": "/images/carrot-souffle.png"
+}

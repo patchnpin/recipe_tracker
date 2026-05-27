@@ -1,0 +1,78 @@
+{
+  "slug": "cauliflower-tacos",
+  "title": "Cauliflower Tacos",
+  "description": "Delicious cauliflower tacos filled with seasoned cauliflower and topped with fresh salsa.",
+  "emoji": "�",
+  "tags": ["main", "vegetarian", "weeknight"],
+
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": 40,
+  "servings": 4,
+  "difficulty": "Easy",
+  "source": "https://themadisonstable.com/index.php/2021/06/17/crispy-cauliflower-tinga-tacos-with-honey-lime-avocado-crema/",
+
+  "ingredients": [
+    {
+        "section": "Tacos",
+        "items": [
+            { "amount": 2, "unit": "tbsp", "name": "olive oil" },
+            { "amount": 1, "name": "head of cauliflower" },
+            { "amount": 1, "name": "yellow onion" },
+            { "amount": 3, "name": "chipolte peppers in adobo" },
+            { "amount": 0.5, "unit": "tsp", "name": "dried oregano" },
+            { "amount": 1, "unit": "tsp", "name": "salt" },
+            { "amount": 0.5, "unit": "cups", "name": "red enchilada sauce" },
+            { "amount": 8, "name": "corn tortillas" },
+            { "amount": 0.5, "unit": "cup", "name": "shredded pepper jack cheese" },
+            { "amount": 0.5, "unit": "cup", "name": "shredded cheddar cheese" }
+        ]
+     },
+     {
+        "section": "Honey Lime Avocado Crema",
+        "items": [
+            { "amount": 1, "unit": "large", "name": "avocado, halved" },
+            { "amount": 0.5, "unit": "cup", "name": "fresh cilantro" },
+            { "amount": "1-2", "unit": "tsp", "name": "honey" },
+            { "amount": 1, "unit": "clove", "name": "garlic, grated" },
+            { "amount": 2, "unit": "whole", "name": "limes, juiced" }
+        ]
+     }
+  ],
+  "steps": [
+    {
+      "title": "Preheat the oven",
+      "text": "Preheat the oven to 425° F."
+    },
+    {
+      "title": "Cook the cauliflower filling",
+      "text": "Heat the olive oil in a large skillet over high heat. When the oil shimmers, add the chopped up cauliflower and onion. Cook, stirring occasionally, until the cauliflower is charring, about 5 minutes."
+    },
+    {
+      "title": "Simmer the sauce",
+      "text": "Add the chipotle peppers, enchilada sauce, oregano, salt, and 1/3 cup water. Reduce the heat to medium and simmer until the sauce has thickened slightly, about 10 minutes. Remove from the heat."
+    },
+    {
+      "title": "Warm the tortillas",
+      "text": "Warm the tortillas in the microwave for 30 seconds to 1 minute, until pliable."
+    },
+    {
+      "title": "Assemble the tacos",
+      "text": "Rub the outside of the tortillas with olive oil on a baking sheet. Lay each tortilla flat and evenly layer with cheese and the cauliflower mixture. Fold the other half of each tortilla over the filling, gently pressing to adhere."
+    },
+    {
+      "title": "Bake until crispy",
+      "text": "Transfer the tacos to the oven and bake for 5–8 minutes. Flip and cook for another 5 minutes, or until the cheese has melted and the tortillas are crisp."
+    },
+    {
+      "title": "Make the Honey Lime Avocado Crema",
+      "text": "Combine all crema ingredients in a blender and blend until smooth and creamy. Season with salt to taste."
+    },
+    {
+      "title": "Serve",
+      "text": "Serve the tacos topped with avocado, lettuce, lime wedges, and any other desired toppings."
+    }
+  ],
+  "notes": "",
+  "image": "/images/cauliflower-tacos.png"
+}

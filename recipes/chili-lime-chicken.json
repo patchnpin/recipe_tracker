@@ -1,0 +1,68 @@
+{
+  "slug": "chili-lime-chicken",
+  "title": "Chili Lime Chicken",
+  "description": "Zesty chili lime marinated chicken served with rice, black beans, and avocado dip.",
+  "emoji": "🍗",
+  "tags": ["chicken", "spicy", "lime", "mexican-inspired"],
+
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 4,
+  "difficulty": "Easy",
+  "source": "Marinade",
+
+  "ingredients": [
+    {
+      "section": "Marinade",
+      "items": [
+        { "amount": 2, "unit": "tbsp", "name": "olive oil" },
+        { "amount": 1, "unit": "tsp", "name": "chili powder" },
+        { "amount": "1/4-1/2", "unit": "tsp", "name": "chipotle chili pepper (optional)" },
+        { "amount": 0.5, "unit": "tsp", "name": "ground cumin" },
+        { "amount": 0.5, "unit": "tsp", "name": "smoked paprika" },
+        { "amount": 0.5, "unit": "tsp", "name": "onion powder" },
+        { "amount": 0.5, "unit": "tsp", "name": "garlic powder" },
+        { "amount": 0.75, "unit": "tsp", "name": "salt" },
+        { "amount": 0.25, "unit": "tsp", "name": "black pepper" },
+        { "amount": 1, "unit": "tsp", "name": "brown sugar" },
+        { "amount": 1, "unit": "whole", "name": "lime, juiced (about 2 tbsp)" },
+        { "amount": 1, "unit": "whole", "name": "lime zest" }
+      ]
+    },
+    {
+      "section": "Sides",
+      "items": [
+        { "amount": null, "unit": null, "name": "rice" },
+        { "amount": null, "unit": null, "name": "black beans" },
+        { "amount": null, "unit": null, "name": "avocado dip" }
+      ]
+    }
+  ],
+
+  "steps": [
+    {
+      "title": "Make the marinade",
+      "text": "In a bowl, whisk together olive oil, chili powder, chipotle chili pepper (if using), cumin, smoked paprika, onion powder, garlic powder, salt, pepper, and brown sugar. Add fresh lime juice and lime zest and mix until fully combined."
+    },
+    {
+      "title": "Marinate the chicken",
+      "text": "Add chicken to the marinade and coat well. Cover and refrigerate for at least 30 minutes, or up to 24 hours for deeper flavor."
+    },
+    {
+      "title": "Cook the chicken",
+      "text": "Heat a skillet or grill over medium-high heat. Cook chicken for about 5–7 minutes per side, or until fully cooked and slightly charred on the outside."
+    },
+    {
+      "title": "Prepare the sides",
+      "text": "Cook rice and heat black beans according to preference. Prepare or mash avocado dip while chicken cooks."
+    },
+    {
+      "title": "Serve",
+      "text": "Slice the chicken and serve with rice, black beans, and avocado dip. Finish with extra lime juice if desired."
+    }
+  ],
+
+  "notes": ["Great for bowls, tacos, or meal prep."],
+  "image": "/images/chili-lime-chicken.png"
+}

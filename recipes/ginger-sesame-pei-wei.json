@@ -1,0 +1,50 @@
+{
+  "slug": "ginger-sesame-pei-wei",
+  "title": "Ginger Sesame Pei Wei",
+  "description": "Ginger Sesame chicken marinate with vegetable fried rice.",
+  "emoji": "🍽",
+  "tags": ["asian", "chicken"],
+
+  "prepTime": 40,
+  "cookTime": 20,
+  "totalTime": 60,
+  "servings": 4,
+  "difficulty": "Easy",
+  "source": "Where did this recipe come from?",
+
+  "ingredients": [
+    {
+    "section": "Marinade",
+    "items": [
+            { "amount": 2, "unit": "tbsp", "name": "sesame oil" },
+            { "amount": 1, "unit": "clove", "name": "garlic" },
+            { "amount": 3, "unit": "whole", "name": "green onions" },
+            { "amount": 1, "unit": "tbsp", "name": "minced ginger" },
+            { "amount": 0.25, "unit": "cup", "name": "coconut aminos" },
+            { "amount": 2, "unit": "whole", "name": "chicken breasts" }
+        ]
+    },
+    {
+    "section": "Vegetable Fried Rice",
+    "items": [
+            { "name": "Vegetable Fried Rice from Trader Joe's" }
+        ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Marinade the chicken",
+      "text": "Place the chicken breasts in a ziploc bag. Add the sesame oil, garlic, green onions, ginger, and coconut aminos to the bag. Seal the bag and massage the marinade into the chicken. Place in the fridge for at least 30 minutes, or up to 24 hours."
+    },
+    {
+      "title": "Cook the Chicken",
+      "text": "Heat a skillet over medium-high heat. Remove the chicken from the marinade and cook for 5-7 minutes per side, or until cooked through."
+    },
+    {
+      "title": "Cook the Fried Rice",
+      "text": "Follow the instructions on the package to cook the vegetable fried rice."
+    }
+  ],
+  "notes": "",
+  "image": "/images/ginger-sesame-pei-wei.png"
+}

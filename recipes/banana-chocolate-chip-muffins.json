@@ -1,0 +1,64 @@
+{
+  "slug": "banana-chocolate-chip-muffins",
+  "title": "Madison’s Banana Chocolate Chip Muffins",
+  "description": "Moist banana muffins packed with mini chocolate chips and a soft, tender crumb.",
+  "emoji": "🍌",
+  "tags": ["breakfast", "muffins", "banana", "chocolate chip", "baking"],
+
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 12,
+  "difficulty": "Easy",
+  "source": "Breakfast",
+
+  "ingredients": [
+    {
+      "section": "Muffins",
+      "items": [
+        { "amount": 4, "unit": "whole", "name": "ripe bananas, medium" },
+        { "amount": 0.33, "unit": "cup", "name": "butter, melted and cooled" },
+        { "amount": 0.66, "unit": "cup", "name": "sugar" },
+        { "amount": 1, "unit": "whole", "name": "egg" },
+        { "amount": 1, "unit": "tsp", "name": "vanilla extract" },
+        { "amount": 1, "unit": "tsp", "name": "baking soda" },
+        { "amount": "pinch", "unit": "", "name": "salt" },
+        { "amount": 1.5, "unit": "cups", "name": "all-purpose flour" },
+        { "amount": 1, "unit": "cup", "name": "mini semi-sweet chocolate chips" }
+      ]
+    }
+  ],
+
+  "steps": [
+    {
+      "title": "Preheat oven",
+      "text": "Preheat the oven to 350°F and grease a muffin tin or line it with paper liners."
+    },
+    {
+      "title": "Mash bananas",
+      "text": "In a large bowl, mash the bananas with the melted butter using a fork until the mixture is smooth and creamy with no large chunks."
+    },
+    {
+      "title": "Add wet ingredients",
+      "text": "Stir in the sugar, egg, and vanilla extract until just combined."
+    },
+    {
+      "title": "Add leavening",
+      "text": "Mix in the baking soda and salt evenly throughout the batter."
+    },
+    {
+      "title": "Add dry ingredients",
+      "text": "Gently fold in the flour and chocolate chips until just combined. Do not overmix."
+    },
+    {
+      "title": "Bake",
+      "text": "Divide batter evenly into muffin cups and bake for 18–20 minutes, or until a toothpick inserted in the center comes out clean."
+    },
+    {
+      "title": "Cool",
+      "text": "Let muffins cool in the pan for a few minutes before transferring to a wire rack to finish cooling."
+    }
+  ],
+
+  "notes": [ "Overripe bananas with lots of brown spots give the best flavor and sweetness." ]
+}

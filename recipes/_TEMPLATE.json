@@ -14,7 +14,7 @@
 
   "ingredients": [
     { "amount": 2, "unit": "cups", "name": "ingredient name" },
-    { "amount": 1, "unit": "tbsp", "name": "another ingredient" },
+    { "amount": 0.5, "unit": "tbsp", "name": "another ingredient" },
     { "amount": 3, "name": "eggs" },
     { "name": "salt and pepper to taste" }
   ],

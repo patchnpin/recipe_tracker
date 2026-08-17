@@ -1,0 +1,41 @@
+{
+  "slug": "rosemary-potatoes",
+  "title": "Rosemary Potatoes",
+  "description": "Crispy roasted red potatoes seasoned with rosemary, garlic, lemon pepper, and salt.",
+  "emoji": "🥔",
+  "tags": ["side-dish", "vegetarian", "weeknight", "quick-and-easy"],
+
+  "prepTime": 10,
+  "cookTime": 35,
+  "totalTime": 45,
+  "servings": 4,
+  "difficulty": "Easy",
+  "source": "My recipe",
+
+  "ingredients": [
+    { "amount": 1, "unit": "lb", "name": "red potatoes" },
+    { "name": "olive oil, enough to coat the potatoes" },
+    { "name": "salt, to taste" },
+    { "name": "garlic powder, to taste" },
+    { "name": "dried rosemary, to taste" },
+    { "name": "lemon pepper, to taste" }
+  ],
+
+  "steps": [
+    {
+      "title": "Prepare the potatoes",
+      "text": "Preheat the oven to 350°F. Cube the red potatoes into bite-sized pieces."
+    },
+    {
+      "title": "Season",
+      "text": "Toss the cubed potatoes with enough olive oil to coat them. Season with salt, garlic powder, rosemary, and lemon pepper to taste, tossing until evenly coated."
+    },
+    {
+      "title": "Bake",
+      "text": "Spread the potatoes in an even layer on a baking sheet. Bake at 350°F for about 35 minutes, or longer as needed depending on your oven, until the potatoes are tender and nicely roasted."
+    }
+  ],
+
+  "notes": "Seasonings can be adjusted to taste. For more browning and crispiness, avoid overcrowding the baking sheet.",
+  "image": "/images/rosemary-potatoes.jpg"
+}

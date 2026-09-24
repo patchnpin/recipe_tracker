@@ -1,0 +1,49 @@
+{
+  "slug": "pizza-pinwheels",
+  "title": "Pizza Pinwheels",
+  "description": "Soft, cheesy pizza pinwheels filled with tomato sauce, mozzarella, salami, and fresh tomatoes, baked until golden and bubbly in a muffin tin.",
+  "emoji": "🍕",
+  "tags": ["quick-and-easy", "appetizer", "main", "crowd-pleaser"],
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 12,
+  "difficulty": "Easy",
+  "ingredients": [
+    {
+      "section": "For the pinwheels",
+      "items": [
+        { "amount": 1, "unit": "can", "name": "Pillsbury pizza dough" },
+        { "name": "tomato sauce, for brushing" },
+        { "amount": 1, "unit": "pack", "name": "thick-cut shredded mozzarella cheese" },
+        { "name": "salami, sliced" },
+        { "name": "tomatoes, chopped" },
+        { "name": "cooking spray or oil, for greasing the muffin tin" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prepare the dough",
+      "text": "Preheat the oven to 400°F. Grease a muffin tin. Roll the pizza dough out into a wide rectangle."
+    },
+    {
+      "title": "Add the toppings",
+      "text": "Brush tomato sauce evenly over the dough. Add the thick-cut shredded mozzarella, followed by the salami and chopped tomatoes."
+    },
+    {
+      "title": "Roll the dough",
+      "text": "Starting from one long side, carefully roll the dough into a log, keeping the toppings tucked inside."
+    },
+    {
+      "title": "Cut the pinwheels",
+      "text": "Cut the dough log into individual slices. Place each slice cut-side up into a greased muffin tin."
+    },
+    {
+      "title": "Bake",
+      "text": "Bake at 400°F for about 20 minutes. Check the pinwheels frequently toward the end of the baking time. They may need additional time depending on how much moisture is in the tomatoes and other toppings."
+    }
+  ],
+  "notes": "The exact baking time can vary depending on the moisture content of the tomatoes and other toppings. Keep an eye on the pinwheels and bake until the dough is cooked through and the cheese is melted and golden.",
+  "image": "/images/pizza-pinwheels.jpg"
+}

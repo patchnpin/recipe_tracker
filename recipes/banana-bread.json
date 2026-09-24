@@ -1,0 +1,52 @@
+{
+  "slug": "banana-bread",
+  "title": "Banana Bread",
+  "description": "Cydney's birthday cake each year.",
+  "emoji": "🍌",
+  "tags": ["baking", "dessert", "comfort-food", "weekend-project"],
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": 55,
+  "servings": 12,
+  "difficulty": "Easy",
+  "source": "Family recipe? Robin Glover",
+  "ingredients": [
+    {
+      "section": "For the banana bread",
+      "items": [
+        { "amount": 1.5, "unit": "cups", "name": "sugar" },
+        { "amount": 1, "unit": "cup", "name": "butter" },
+        { "amount": 2, "name": "eggs" },
+        { "amount": 4, "name": "bananas, mashed" },
+        { "amount": 4, "unit": "tbsp", "name": "milk" },
+        { "amount": 1, "unit": "tsp", "name": "vanilla" },
+        { "amount": 2, "unit": "cups", "name": "flour" },
+        { "amount": 1, "unit": "tsp", "name": "baking soda" }
+      ]
+    },
+    {
+      "section": "For the topping",
+      "items": [
+        { "amount": 7, "unit": "tbsp", "name": "butter, melted" },
+        { "amount": 1, "unit": "cup", "name": "coconut" },
+        { "amount": 5, "unit": "tbsp", "name": "brown sugar" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prepare the batter",
+      "text": "Preheat the oven to 325°F. Grease a 9x13-inch baking pan. Cream together the sugar, butter, and eggs until well combined. Add the mashed bananas, milk, vanilla, flour, and baking soda, and mix until the batter is evenly combined."
+    },
+    {
+      "title": "Prepare the topping",
+      "text": "Pour the banana bread batter into the greased 9x13-inch pan. In a separate bowl, mix together the melted butter, coconut, and brown sugar until evenly combined. Spread the topping evenly over the cake batter."
+    },
+    {
+      "title": "Bake",
+      "text": "Bake at 325°F for 30–40 minutes, or until the banana bread is baked through and the topping is golden."
+    }
+  ],
+  "notes": "Check the center for doneness toward the end of the baking time, as oven temperatures can vary.",
+  "image": "/images/banana-bread.png"
+}

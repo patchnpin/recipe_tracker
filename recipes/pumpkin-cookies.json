@@ -1,0 +1,66 @@
+{
+  "slug": "pumpkin-cookies",
+  "title": "Pumpkin Cookies",
+  "description": "Soft, moist pumpkin cookies warmly spiced with pumpkin pie spice and cinnamon. These thick cookies have a tender texture and need a full bake to avoid a gummy center.",
+  "emoji": "🎃",
+  "tags": ["baking", "dessert", "fall", "comfort-food"],
+  "prepTime": 15,
+  "cookTime": 21,
+  "totalTime": 36,
+  "servings": 12,
+  "difficulty": "Easy",
+  "source": "Personal recipe",
+  "ingredients": [
+    {
+      "section": "For the cookies",
+      "items": [
+        { "amount": 0.5, "unit": "cup", "name": "unsalted butter, softened" },
+        { "amount": 0.75, "unit": "cup", "name": "light brown sugar" },
+        { "amount": 0.75, "unit": "cup", "name": "granulated sugar" },
+        { "amount": 1, "unit": "cup", "name": "canned pumpkin puree" },
+        { "amount": 0.25, "unit": "cup", "name": "sour cream" },
+        { "amount": 1, "name": "large egg" },
+        { "amount": 1, "unit": "tsp", "name": "vanilla" },
+        { "amount": 1, "unit": "tsp", "name": "baking soda" },
+        { "amount": 1, "unit": "tsp", "name": "baking powder" },
+        { "amount": 2.5, "unit": "tsp", "name": "pumpkin pie spice" },
+        { "amount": 2, "unit": "tsp", "name": "cinnamon" },
+        { "amount": 0.5, "unit": "tsp", "name": "salt" },
+        { "amount": 2, "unit": "tsp", "name": "cornstarch" },
+        { "amount": 2.5, "unit": "cups", "name": "all-purpose flour" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prepare the oven",
+      "text": "Preheat the oven to 350°F. Line a baking sheet with parchment paper."
+    },
+    {
+      "title": "Cream the butter and sugars",
+      "text": "In a large mixing bowl, cream together the softened butter, light brown sugar, and granulated sugar for about 1 minute."
+    },
+    {
+      "title": "Add the wet ingredients",
+      "text": "Mix in the pumpkin puree, sour cream, egg, and vanilla until combined."
+    },
+    {
+      "title": "Add the dry ingredients",
+      "text": "Add the baking soda, baking powder, pumpkin pie spice, cinnamon, salt, and cornstarch. Mix until combined."
+    },
+    {
+      "title": "Add the flour",
+      "text": "Slowly add the flour and mix until just incorporated. Do not overmix the dough."
+    },
+    {
+      "title": "Shape the cookies",
+      "text": "Immediately after mixing, scoop the dough into approximately 4-tablespoon-sized balls using a spoon. Place them on the prepared baking sheet and flatten each dough ball with the back of the spoon, trying to maintain a round shape."
+    },
+    {
+      "title": "Bake",
+      "text": "Bake at 350°F for 18–21 minutes. Because these cookies are very moist, they need to bake longer than traditional cookies. Keep an eye on them to make sure they do not over-brown, but make sure they bake for the full time needed or the tops may remain gummy."
+    }
+  ],
+  "notes": "These cookies are particularly moist and require a longer bake than traditional cookies. Do not remove them too early, even if the tops look done, or they may have a gummy texture.",
+  "image": "/images/pumpkin-cookies.jpg"
+}
